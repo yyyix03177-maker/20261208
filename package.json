@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "checkJs": false,
+    "allowJs": true,
+    "noEmit": true,
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ]
+  },
+  "include": [
+    "*.js",
+    "public/**/*.js"
+  ],
+  "exclude": [
+    "node_modules",
+    "libraries",
+    "**/libraries/**"
+  ]
+}
